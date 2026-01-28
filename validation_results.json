@@ -1,0 +1,368 @@
+{
+  "timestamp": "2026-01-20T10:54:40.009038",
+  "categories": {
+    "A": {
+      "tests": [
+        {
+          "test": "A1: Simulation Steps",
+          "status": "PASS",
+          "expected": 120,
+          "actual": 120,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "A2: Grid Width",
+          "status": "PASS",
+          "expected": 85,
+          "actual": 85,
+          "notes": "Changed from 25 to 85 (340% increase)"
+        },
+        {
+          "test": "A3: Grid Height",
+          "status": "PASS",
+          "expected": 85,
+          "actual": 85,
+          "notes": "Changed from 25 to 85 (340% increase)"
+        },
+        {
+          "test": "A4: BPR Alpha",
+          "status": "PASS",
+          "expected": 0.03,
+          "actual": 0.03,
+          "notes": "Changed from 0.15 to 0.03 (5\u00d7 decrease)"
+        },
+        {
+          "test": "A5: BPR Beta",
+          "status": "PASS",
+          "expected": 1.5,
+          "actual": 1.5,
+          "notes": "Changed from 4.0 to 1.5 (2.67\u00d7 decrease)"
+        },
+        {
+          "test": "A6: Background Traffic",
+          "status": "PASS",
+          "expected": 120,
+          "actual": 120,
+          "notes": "Added to match centralized model"
+        },
+        {
+          "test": "A7: Congestion Capacity",
+          "status": "PASS",
+          "expected": 10,
+          "actual": 10,
+          "notes": "Fixed capacity for BPR calculation"
+        }
+      ],
+      "passed": 7,
+      "failed": 0,
+      "warnings": 0
+    },
+    "B": {
+      "tests": [
+        {
+          "test": "B1: Number of Commuters",
+          "status": "PASS",
+          "expected": 130,
+          "actual": 130,
+          "notes": "Changed from 20 to 130 (650% increase)"
+        },
+        {
+          "test": "B2: Random Seed",
+          "status": "PASS",
+          "expected": 42,
+          "actual": 42,
+          "notes": "Added for reproducibility"
+        },
+        {
+          "test": "B3: Income Distribution - Low",
+          "status": "PASS",
+          "expected": 0.5,
+          "actual": 0.5,
+          "notes": "Changed from 0.3 to 0.5"
+        },
+        {
+          "test": "B4: Income Distribution - Middle",
+          "status": "PASS",
+          "expected": 0.3,
+          "actual": 0.3,
+          "notes": "Changed from 0.5 to 0.3"
+        },
+        {
+          "test": "B5: Income Distribution - High",
+          "status": "PASS",
+          "expected": 0.2,
+          "actual": 0.2,
+          "notes": "Kept at 0.2"
+        },
+        {
+          "test": "B6: Health Distribution - Good",
+          "status": "PASS",
+          "expected": 0.9,
+          "actual": 0.9,
+          "notes": "Changed from 0.8 to 0.9"
+        },
+        {
+          "test": "B7: Health Distribution - Poor",
+          "status": "PASS",
+          "expected": 0.1,
+          "actual": 0.1,
+          "notes": "Changed from 0.2 to 0.1"
+        },
+        {
+          "test": "B8: Payment Distribution - PAYG",
+          "status": "PASS",
+          "expected": 0.8,
+          "actual": 0.8,
+          "notes": "Changed from 0.7 to 0.8"
+        },
+        {
+          "test": "B9: Payment Distribution - Subscription",
+          "status": "PASS",
+          "expected": 0.2,
+          "actual": 0.2,
+          "notes": "Changed from 0.3 to 0.2"
+        },
+        {
+          "test": "B10: Disability Distribution - Has Disability",
+          "status": "PASS",
+          "expected": 0.2,
+          "actual": 0.2,
+          "notes": "Changed from 0.1 to 0.2"
+        },
+        {
+          "test": "B11: Tech Access Distribution - Has Access",
+          "status": "PASS",
+          "expected": 0.95,
+          "actual": 0.95,
+          "notes": "Changed from 0.85 to 0.95"
+        }
+      ],
+      "passed": 11,
+      "failed": 0,
+      "warnings": 0
+    },
+    "D": {
+      "tests": [
+        {
+          "test": "D1: Value of Time - Low Income",
+          "status": "PASS",
+          "expected": 5,
+          "actual": 5,
+          "notes": "Changed from 0.13 to 5 (38\u00d7 increase)"
+        },
+        {
+          "test": "D2: Value of Time - Middle Income",
+          "status": "PASS",
+          "expected": 10,
+          "actual": 10,
+          "notes": "Changed from 0.25 to 10 (40\u00d7 increase)"
+        },
+        {
+          "test": "D3: Value of Time - High Income",
+          "status": "PASS",
+          "expected": 20,
+          "actual": 20,
+          "notes": "Changed from 0.50 to 20 (40\u00d7 increase)"
+        },
+        {
+          "test": "D4: Utility Coefficient - Cost (beta_C)",
+          "status": "PASS",
+          "expected": -0.15,
+          "actual": -0.15,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "D5: Utility Coefficient - Time (beta_T)",
+          "status": "PASS",
+          "expected": -0.09,
+          "actual": -0.09,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "D6: Utility Coefficient - Walk (beta_W)",
+          "status": "PASS",
+          "expected": -0.04,
+          "actual": -0.04,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "D7: ASC - Car",
+          "status": "PASS",
+          "expected": 0,
+          "actual": 0,
+          "notes": "Changed from -1,000,000 to 0 (removed extreme test value)"
+        },
+        {
+          "test": "D8: ASC - Bike",
+          "status": "PASS",
+          "expected": 0,
+          "actual": 0,
+          "notes": "Changed from -1,000,000 to 0 (removed extreme test value)"
+        },
+        {
+          "test": "D9: ASC - Bus",
+          "status": "PASS",
+          "expected": 0,
+          "actual": 0,
+          "notes": "Changed from +2,000,000 to 0 (removed extreme test value)"
+        },
+        {
+          "test": "D10: ASC - Train",
+          "status": "PASS",
+          "expected": 0,
+          "actual": 0,
+          "notes": "Changed from +2,000,000 to 0 (removed extreme test value)"
+        },
+        {
+          "test": "D11: ASC - MaaS Bundle",
+          "status": "PASS",
+          "expected": 8,
+          "actual": 8,
+          "notes": "Preference for MaaS bundles"
+        }
+      ],
+      "passed": 11,
+      "failed": 0,
+      "warnings": 0
+    },
+    "E": {
+      "tests": [
+        {
+          "test": "E1: UberLike1 Capacity",
+          "status": "PASS",
+          "expected": 15,
+          "actual": 15,
+          "notes": "Changed from 50 to 15 (3.3\u00d7 decrease)"
+        },
+        {
+          "test": "E2: UberLike1 Price",
+          "status": "PASS",
+          "expected": 15.5,
+          "actual": 15.5,
+          "notes": "Changed from 1.2 to 15.5 (13\u00d7 increase)"
+        },
+        {
+          "test": "E3: UberLike2 Capacity",
+          "status": "PASS",
+          "expected": 19,
+          "actual": 19,
+          "notes": "Changed from 30 to 19 (1.6\u00d7 decrease)"
+        },
+        {
+          "test": "E4: UberLike2 Price",
+          "status": "PASS",
+          "expected": 16.5,
+          "actual": 16.5,
+          "notes": "Changed from 1.0 to 16.5 (16.5\u00d7 increase)"
+        },
+        {
+          "test": "E5: BikeShare1 Capacity",
+          "status": "PASS",
+          "expected": 10,
+          "actual": 10,
+          "notes": "Kept at 10"
+        },
+        {
+          "test": "E6: BikeShare1 Price",
+          "status": "PASS",
+          "expected": 2.5,
+          "actual": 2.5,
+          "notes": "Changed from 0.5 to 2.5 (5\u00d7 increase)"
+        },
+        {
+          "test": "E7: BikeShare2 Capacity",
+          "status": "PASS",
+          "expected": 12,
+          "actual": 12,
+          "notes": "Changed from 8 to 12 (1.5\u00d7 increase)"
+        },
+        {
+          "test": "E8: BikeShare2 Price",
+          "status": "PASS",
+          "expected": 3.0,
+          "actual": 3.0,
+          "notes": "Changed from 0.4 to 3.0 (7.5\u00d7 increase)"
+        }
+      ],
+      "passed": 8,
+      "failed": 0,
+      "warnings": 0
+    },
+    "F": {
+      "tests": [
+        {
+          "test": "F1: Public Transport - Train On-Peak",
+          "status": "PASS",
+          "expected": 3.0,
+          "actual": 3.0,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "F2: Public Transport - Train Off-Peak",
+          "status": "PASS",
+          "expected": 2.6,
+          "actual": 2.6,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "F3: Public Transport - Bus On-Peak",
+          "status": "PASS",
+          "expected": 2.4,
+          "actual": 2.4,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "F4: Public Transport - Bus Off-Peak",
+          "status": "PASS",
+          "expected": 2.0,
+          "actual": 2.0,
+          "notes": "Aligned with centralized model"
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "warnings": 0
+    },
+    "G": {
+      "tests": [
+        {
+          "test": "G1: Subsidy - Low Income Bike",
+          "status": "PASS",
+          "expected": 0.5,
+          "actual": 0.5,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "G2: Subsidy - Low Income Car",
+          "status": "PASS",
+          "expected": 0.55,
+          "actual": 0.55,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "G3: Subsidy - Middle Income Bike",
+          "status": "PASS",
+          "expected": 0.23,
+          "actual": 0.23,
+          "notes": "Aligned with centralized model"
+        },
+        {
+          "test": "G4: Subsidy - High Income Bike",
+          "status": "PASS",
+          "expected": 0.1,
+          "actual": 0.1,
+          "notes": "Aligned with centralized model"
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "warnings": 0
+    }
+  },
+  "summary": {
+    "total_tests": 45,
+    "passed": 45,
+    "failed": 0,
+    "warnings": 0
+  }
+}

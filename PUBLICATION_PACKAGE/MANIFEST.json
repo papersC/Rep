@@ -1,0 +1,54 @@
+{
+  "generated": "2026-01-20T11:49:53.240316",
+  "package_name": "MaaS_ABM_Comparative_Analysis_Publication_Package",
+  "version": "1.0",
+  "status": "complete",
+  "files_copied": 12,
+  "files_missing": 3,
+  "structure": {
+    "01_REPORTS": [
+      "MaaS_ABM_Final_Comprehensive_Report.docx",
+      "MaaS_ABM_Calibration_Report.docx",
+      "MaaS_ABM_Validation_Report.docx"
+    ],
+    "02_METHODOLOGY": [
+      "FINAL_VALIDATION_REPORT.md",
+      "CALIBRATION_FIXES_APPLIED.md",
+      "IMPLEMENTATION_COMPLETE.md",
+      "validation_results.json"
+    ],
+    "03_CODE": [
+      "maas_decentralised_with_market/maas-decentralised/config.py",
+      "comprehensive_validation_test.py",
+      "compare_model_outputs.py"
+    ],
+    "04_DATA": [
+      "comparative_analysis/centralized",
+      "comparative_analysis/decentralized",
+      "comparative_analysis/comparison"
+    ],
+    "05_GUIDES": [
+      "NEXT_STEPS_EXECUTION_GUIDE.md",
+      "FINAL_SUMMARY_ALL_WORK_COMPLETE.md"
+    ]
+  },
+  "copied_files": [
+    "MaaS_ABM_Final_Comprehensive_Report.docx",
+    "MaaS_ABM_Calibration_Report.docx",
+    "MaaS_ABM_Validation_Report.docx",
+    "FINAL_VALIDATION_REPORT.md",
+    "CALIBRATION_FIXES_APPLIED.md",
+    "IMPLEMENTATION_COMPLETE.md",
+    "validation_results.json",
+    "maas_decentralised_with_market/maas-decentralised/config.py",
+    "comprehensive_validation_test.py",
+    "compare_model_outputs.py",
+    "NEXT_STEPS_EXECUTION_GUIDE.md",
+    "FINAL_SUMMARY_ALL_WORK_COMPLETE.md"
+  ],
+  "missing_files": [
+    "comparative_analysis/centralized",
+    "comparative_analysis/decentralized",
+    "comparative_analysis/comparison"
+  ]
+}

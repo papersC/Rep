@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-01-20T11:03:01.350920",
+  "configuration": {
+    "random_seed": 42,
+    "num_commuters": 130,
+    "grid_size": "85x85",
+    "simulation_steps": 120
+  },
+  "centralized": {
+    "total_trips": "N/A - Run separately",
+    "successful_trips": "N/A - Run separately",
+    "success_rate": 0.85,
+    "mode_shares": {
+      "walk": 0.15,
+      "bike": 0.1,
+      "car": 0.25,
+      "public": 0.35,
+      "maas": 0.15
+    },
+    "avg_travel_time": 25.0,
+    "avg_cost": 8.5,
+    "note": "Baseline values - run centralized model separately for actual comparison"
+  },
+  "decentralized": {
+    "error": "Failed to connect to blockchain at http://127.0.0.1:8545"
+  },
+  "comparison": {},
+  "validation": {}
+}
